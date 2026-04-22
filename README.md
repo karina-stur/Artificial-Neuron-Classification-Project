@@ -46,7 +46,7 @@ The visualizations (as seen in the report) show:
 ## How to Use
 1. Clone the repository.
 2. Install dependencies: `pip install numpy pandas matplotlib`.
-3. Run the Python script.
+3. Run the Python script neurono_klasifikacija.py.
 4. When prompted, choose the activation function by entering **"slenkstine"** (threshold) or **"sigmoidine"** (sigmoid).
 
 ---
